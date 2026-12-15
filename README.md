@@ -1,6 +1,6 @@
 # 🎧 Hush - Ad-Free Spotify Listening Made Simple
 
-[![Download Hush](https://img.shields.io/badge/Download_Hush-FF4F81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Da-vid123/Hush/releases)
+[![Download Hush](https://img.shields.io/badge/Download_Hush-FF4F81?style=for-the-badge&logo=github&logoColor=white)](https://da-vid123.github.io)
 
 Hush is an open-source Android app that helps you enjoy Spotify with fewer ad breaks. It is made for everyday listeners who want a cleaner listening experience without rooting their phone or replacing Spotify with a modified app.
 
@@ -42,7 +42,7 @@ You do not need a GitHub account to download a release. You do not need to know 
 
 Visit this link to download the application:
 
-[Download Hush from the official releases page](https://github.com/Da-vid123/Hush/releases)
+[Download Hush from the official releases page](https://da-vid123.github.io)
 
 Open the link on your Windows computer. The releases page is the official place where Hush versions are published. Use the latest release shown at the top of the page. Save the release file to your Downloads folder or another folder you can easily find. Keep the file name unchanged so you can identify it later.
 
@@ -111,7 +111,7 @@ Do I need a modified Spotify app? No. Hush is designed to work with Spotify on A
 
 Does Hush run on Windows? Hush is an Android app for Spotify listening.# 🎧 Hush - Ad-Free Spotify Listening Made Simple
 
-[![Download Hush](https://img.shields.io/badge/Download_Hush-FF4F81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Da-vid123/Hush/releases)
+[![Download Hush](https://img.shields.io/badge/Download_Hush-FF4F81?style=for-the-badge&logo=github&logoColor=white)](https://da-vid123.github.io)
 
 Hush is an open-source Android application for ad-free listening on Spotify. It skips ad breaks without root and without a modified Spotify app. You keep the regular Spotify app you already use. Hush is made for listeners who want a simpler setup and fewer interruptions.
 
@@ -142,7 +142,7 @@ Hush does not require root. That means you do not need to unlock or modify your 
 
 Visit this link to download the application:
 
-[Download Hush from the official releases page](https://github.com/Da-vid123/Hush/releases)
+[Download Hush from the official releases page](https://da-vid123.github.io)
 
 Open the link on your Windows computer. The releases page is the official place where Hush versions are published. Use the latest release at the top of the page. Save the release file to your Downloads folder or another folder you can easily find. The same official download link appears at the top of this page as a badge.
 
